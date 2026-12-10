@@ -4,90 +4,154 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Baillie O'Grady - Freelance WordPress Developer</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link
+      rel="preload"
+      href="./img/cursor.svg"
+      as="image"
+      type="image/svg+xml"
+    />
     <link rel="stylesheet" href="./src/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
 
-  <body class="flex flex-col lg:justify-between gap-y-16 lg:min-h-[100vh] p-4">
+  <body class="flex flex-col lg:justify-between gap-y-16 p-4">
     <main
-      class="flex flex-col sm:flex-row flex-wrap sm:justify-between gap-y-16"
+      class="flex flex-col sm:flex-row flex-wrap sm:justify-between gap-y-16 relative"
     >
-      <div class="max-w-[360px]">
-        <h1 class="max-w-[460px]">Freelance WordPress Developer</h1>
-        <img
-          src="./img/baillie-ogrady-visiting-elephants-in-thailand.jpg"
-          alt="Baillie O'Grady visiting elephants in Thailand"
-          class="max-w-full aspect-square object-cover mb-6"
-        />
-        <p>
-          8 years of experience helping web agencies turn custom Figma designs
-          into fast, intuitive WordPress websites.
-        </p>
-        <p>
-          Extensive experience with ACF Pro, now specialising in bespoke
-          WordPress block theme development using modern CSS and native
-          Gutenberg functionality.
-        </p>
-        <p>
-          <a
-            href="mailto:hello@baillieogrady.com"
-            class="underline hover:no-underline"
-            >Email me a link to your Figma designs for a free fixed quote.</a
-          >
-        </p>
-      </div>
+      <div class="max-w-full lg:w-[80%]">
+        <div class="flex justify-between">
+          <h1 class="max-w-full w-[720px]">
+            Building custom WordPress websites since 2017
+          </h1>
+          <div class="hidden lg:block text-right">
+            <h2>Recent work</h2>
+            <ul class="flex flex-col gap-1">
+              <li>
+                <a
+                  href="https://www.eastlondonprintmakers.co.uk/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:no-underline"
+                  data-hover-image="east-london"
+                  >eastlondonprintmakers.co.uk</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://harlem.capital"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:no-underline"
+                  data-hover-image="harlem"
+                  >harlem.capital</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://whatahowler.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:no-underline"
+                  data-hover-image="what-a-howler"
+                  >whatahowler.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://thehordern.com.au"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:no-underline"
+                  data-hover-image="the-hordern"
+                  >thehordern.com.au</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://hotpmo.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:no-underline"
+                  data-hover-image="hot-pmo"
+                  >hotpmo.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.coachhub.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline hover:no-underline"
+                  data-hover-image="coachhub"
+                  >coachhub.com</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="relative mb-6 w-full max-w-full aspect-[16/9] overflow-hidden"
+        >
+          <img
+            id="portfolio-image"
+            src="./img/me-visiting-elephants-in-thailand.jpg"
+            alt="Baillie O'Grady visiting elephants in Thailand"
+            class="block h-full w-full object-cover"
+          />
+        </div>
+        <div class="max-w-[375px]">
+          <h2>Updated on 10th December 2026</h2>
 
-      <div class="sm:text-right">
-        <h2>Work</h2>
-        <ul class="flex flex-col gap-1">
-          <li>
+          <p>
+            Hello, I'm Baillie, a Freelance WordPress Developer from Manchester,
+            England.
+          </p>
+          <p>
+            I've spent the last 9 years helping web agencies turn custom Figma
+            designs into fast, intuitive WordPress websites.
+          </p>
+          <p>
+            I have extensive experience with ACF Pro and recently switched to
+            block themes using modern CSS and native Gutenberg functionality.
+          </p>
+          <p>
+            I take projects from Figma handoff to a finished WordPress site by
+            translating designs into clean, semantic HTML and CSS with Codex and
+            Figma MCP, adding vanilla JavaScript where needed, packaging custom
+            blocks in a site-specific plugin, and building the site with a
+            custom block theme.
+          </p>
+          <p class="flex gap-x-8">
             <a
-              href="https://www.eastlondonprintmakers.co.uk/"
+              href="https://github.com/baillieogrady/starter-theme"
+              target="_blank"
+              rel="noopener noreferrer"
               class="underline hover:no-underline"
-              >eastlondonprintmakers.co.uk</a
+              >Starter theme</a
             >
-          </li>
-          <li>
             <a
-              href="https://harlem.capital"
+              href="https://github.com/baillieogrady/starter-blocks-plugin"
+              target="_blank"
+              rel="noopener noreferrer"
               class="underline hover:no-underline"
-              >harlem.capital</a
+              >Starter blocks plugin</a
             >
-          </li>
-          <li>
+          </p>
+          <!-- <p>
             <a
-              href="https://whatahowler.com"
+              href="mailto:hello@baillieogrady.com"
               class="underline hover:no-underline"
-              >whatahowler.com</a
+              >Email me your Figma designs for a free fixed
+              <span class="mailto-label">quote.</span></a
             >
-          </li>
-          <li>
-            <a
-              href="https://thehordern.com.au"
-              class="underline hover:no-underline"
-              >thehordern.com.au</a
-            >
-          </li>
-          <li>
-            <a href="https://hotpmo.com" class="underline hover:no-underline"
-              >hotpmo.com</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.coachhub.com/"
-              class="underline hover:no-underline"
-              >coachhub.com</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.stjosephsservices.co.uk/"
-              class="underline hover:no-underline"
-              >stjosephsservices.co.uk</a
-            >
-          </li>
-        </ul>
+          </p> -->
+        </div>
       </div>
     </main>
     <footer>
@@ -96,17 +160,20 @@
           <a
             href="mailto:hello@baillieogrady.com"
             class="underline hover:no-underline"
-            >hello@baillieogrady.com</a
+            ><span class="mailto-label">hello@baillieogrady.com</span></a
           >
         </li>
         <li>
           <a
             href="https://github.com/baillieogrady"
+            target="_blank"
+            rel="noopener noreferrer"
             class="underline hover:no-underline"
             >Github</a
           >
         </li>
       </ul>
     </footer>
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>

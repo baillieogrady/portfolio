@@ -2,28 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-  font-family: "Open Sans";
-  src: url("../fonts/OpenSans-Regular.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Bebas Neue";
-  src: url("../fonts/BebasNeue-Regular.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-
 :root {
   color-scheme: dark;
 }
 
+::selection {
+  background: #0000ff;
+  color: #fff;
+}
+
 body {
-  @apply min-h-screen bg-black text-grey font-sans leading-7 m-0 flex flex-col;
+  @apply min-h-screen bg-black text-grey font-["Geist"] leading-[1.4] m-0 flex flex-col;
+}
+
+html,
+html * {
+  cursor: url("../img/cursor.svg") 5 4, auto;
 }
 
 main {
@@ -32,23 +26,77 @@ main {
 
 h1,
 h2 {
-  @apply mb-4 font-heading leading-none;
+  @apply mb-5 font-["Bricolage_Grotesque"] leading-none;
 }
 
 h1 {
-  font-size: 4.236rem;
+  @apply text-[2.618rem] lg:text-[4.236rem];
 }
 
 h2 {
-  font-size: 2.618rem;
+  @apply border border-white p-1 inline-block;
 }
 
 p {
-  @apply mb-6;
+  @apply mb-5;
 }
 
 a {
   @apply text-grey hover:no-underline;
+}
+
+a,
+a * {
+  cursor: pointer;
+}
+
+a[target="_blank"]::after {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 8px);
+  width: 0.75em;
+  height: 0.75em;
+  background: center / contain no-repeat url("../img/external-link-outline.svg");
+  content: "";
+  filter: brightness(0) invert(1);
+  opacity: 0;
+  transform: translateY(-50%);
+}
+
+a[target="_blank"] {
+  position: relative;
+  display: inline-block;
+}
+
+a[target="_blank"]:hover::after,
+a[target="_blank"]:focus-visible::after {
+  opacity: 1;
+}
+
+footer a[target="_blank"]::after {
+  right: calc(100% + 8px);
+  left: auto;
+}
+
+.mailto-label {
+  white-space: nowrap;
+}
+
+a[href^="mailto:"] .mailto-label::after {
+  display: inline-block;
+  width: 0.75em;
+  height: 0.75em;
+  margin-left: 0.3em;
+  background: center / contain no-repeat url("../img/email-outline.svg");
+  content: "";
+  filter: brightness(0) invert(1);
+  opacity: 0;
+  vertical-align: -0.08em;
+}
+
+a[href^="mailto:"]:hover .mailto-label::after,
+a[href^="mailto:"]:focus-visible .mailto-label::after {
+  opacity: 1;
 }
 
 ul {
